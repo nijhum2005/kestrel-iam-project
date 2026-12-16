@@ -1,0 +1,101 @@
+﻿UserID,Name,Department,Role,Manager,Status,Hire date,Entra account,Okta account,MFA status,Last activity,Okta pilot
+K001,Grace Okafor,Sales,Sales Rep,Farid Ito,Active,10/11/2025,,,Not registered,,N
+K002,Quinn Johnson,Sales,Sales Rep,Olivia Khan,Active,15/02/2023,,,Not registered,,N
+K003,Zane Lee,Sales,Sales Rep,Farid Nguyen,Active,24/07/2025,,,Not registered,,N
+K004,Amelia Brown,Sales,Sales Rep,Xavier Nguyen,Active,7/04/2023,,,Not registered,,N
+K005,Hannah Haddad,Sales,Sales Rep,Aisha Fraser,Active,5/01/2026,,,Not registered,,N
+K006,Farid Patel,Sales,Sales Rep,Farid Ito,Active,13/02/2024,,,Not registered,,N
+K007,Liam Murphy,Sales,Sales Rep,Olivia Khan,Active,25/10/2020,,,Not registered,,N
+K008,Emma Moore,Sales,Sales Rep,Farid Nguyen,Active,11/04/2024,,,Not registered,,N
+K009,Felix Owens,Sales,Sales Rep,Xavier Nguyen,Active,5/07/2022,,,Not registered,,N
+K010,Carmen Lopez,Sales,Sales Rep,Aisha Fraser,Active,6/07/2025,,,Not registered,,N
+K011,Victor Das,Sales,Sales Rep,Farid Ito,Active,14/06/2021,,,Not registered,,N
+K012,Dev Rossi,Sales,Sales Rep,Olivia Khan,Active,24/02/2024,,,Not registered,,N
+K013,Carmen Carter,Sales,Sales Rep,Farid Nguyen,Active,3/04/2025,,,Not registered,,N
+K014,Layla Kowalski,Sales,Sales Rep,Xavier Nguyen,Active,18/08/2023,,,Not registered,,N
+K015,Nina Moore,Sales,Sales Rep,Aisha Fraser,Active,31/10/2025,,,Not registered,,N
+K016,Nina Ahmed,Sales,Sales Rep,Farid Ito,Active,16/05/2023,,,Not registered,,N
+K017,Zane Haddad,Sales,Sales Rep,Olivia Khan,Active,5/07/2022,,,Not registered,,N
+K018,Mateo Hossain,Sales,Sales Rep,Farid Nguyen,Active,9/11/2022,,,Not registered,,N
+K019,Nina Fraser,Sales,Sales Rep,Xavier Nguyen,Active,9/04/2020,,,Not registered,,N
+K020,Emma Carter,Sales,Sales Rep,Aisha Fraser,Active,20/04/2021,,,Not registered,,N
+K021,Wen Fraser,Sales,Sales Rep,Farid Ito,Active,6/01/2021,,,Not registered,,N
+K022,Maya Chen,Sales,Sales Rep,Olivia Khan,Active,7/02/2018,,,Not registered,,N
+K023,Aisha Haddad,Sales,Sales Rep,Farid Nguyen,Active,16/05/2018,,,Not registered,,N
+K024,Felix Murphy,Sales,Sales Rep,Xavier Nguyen,Active,6/09/2019,,,Not registered,,N
+K025,Elena Haddad,Sales,Sales Rep,Aisha Fraser,Active,9/05/2025,,,Not registered,,N
+K026,Farid Ito,Sales,Sales Manager,Executive team,Active,12/09/2024,,,Not registered,,N
+K027,Olivia Khan,Sales,Sales Manager,Executive team,Active,20/02/2023,,,Not registered,,N
+K028,Farid Nguyen,Sales,Sales Manager,Executive team,Active,12/11/2023,,,Not registered,,N
+K029,Xavier Nguyen,Sales,Sales Manager,Executive team,Active,29/06/2023,,,Not registered,,N
+K030,Aisha Fraser,Sales,Sales Manager,Executive team,Active,14/01/2022,,,Not registered,,N
+K031,Jia Okafor,Operations,Warehouse Staff,Kofi Carter,Active,29/03/2020,,,Not registered,,N
+K032,Zane Martinez,Operations,Warehouse Staff,Kofi Jones,Active,1/12/2020,,,Not registered,,N
+K033,Ivan Nair,Operations,Warehouse Staff,Dev Evans,Active,8/10/2025,,,Not registered,,N
+K034,Quinn Okafor,Operations,Warehouse Staff,Priya Owens,Active,12/06/2023,,,Not registered,,N
+K035,Kavya Moore,Operations,Warehouse Staff,Ben Patel,Active,27/03/2023,,,Not registered,,N
+K036,Uma Ahmed,Operations,Warehouse Staff,Kofi Carter,Active,26/09/2023,,,Not registered,,N
+K037,Maya Santos,Operations,Warehouse Staff,Kofi Jones,Active,7/08/2026,,,Not registered,,N
+K038,Rohan Owens,Operations,Warehouse Staff,Dev Evans,Active,30/07/2023,,,Not registered,,N
+K039,Sofia Patel,Operations,Warehouse Staff,Priya Owens,Active,14/11/2022,,,Not registered,,N
+K040,Tariq Patel,Operations,Warehouse Staff,Ben Patel,Active,3/04/2024,,,Not registered,,N
+K041,Mateo Tanaka,Operations,Warehouse Staff,Kofi Carter,Active,12/06/2025,,,Not registered,,N
+K042,Amelia Chen,Operations,Warehouse Staff,Kofi Jones,Active,18/05/2018,,,Not registered,,N
+K043,Gabriel Ito,Operations,Warehouse Staff,Dev Evans,Active,3/04/2021,,,Not registered,,N
+K044,Dan Thompson,Operations,Warehouse Staff,Priya Owens,Active,21/07/2021,,,Not registered,,N
+K045,Layla Nguyen,Operations,Warehouse Staff,Ben Patel,Active,18/02/2023,,,Not registered,,N
+K046,Rohan Murphy,Operations,Warehouse Staff,Kofi Carter,Active,7/02/2019,,,Not registered,,N
+K047,Elena Fraser,Operations,Warehouse Staff,Kofi Jones,Active,1/12/2022,,,Not registered,,N
+K048,Carmen Das,Operations,Warehouse Staff,Dev Evans,Active,24/09/2025,,,Not registered,,N
+K049,Bilal Das,Operations,Warehouse Staff,Priya Owens,Active,13/01/2026,,,Not registered,,N
+K050,Olivia Walker,Operations,Warehouse Staff,Ben Patel,Active,12/10/2023,,,Not registered,,N
+K051,Olivia Lee,Operations,Warehouse Staff,Kofi Carter,Active,26/11/2020,,,Not registered,,N
+K052,Xavier Kowalski,Operations,Warehouse Staff,Kofi Jones,Active,30/01/2023,,,Not registered,,N
+K053,Hiro Brown,Operations,Warehouse Staff,Dev Evans,Active,20/01/2020,,,Not registered,,N
+K054,Hannah Nguyen,Operations,Warehouse Staff,Priya Owens,Active,10/10/2022,,,Not registered,,N
+K055,Kofi Carter,Operations,Ops Coordinator,Kofi Silva,Active,1/03/2026,,,Not registered,,N
+K056,Kofi Jones,Operations,Ops Coordinator,Kofi Silva,Active,17/05/2023,,,Not registered,,N
+K057,Dev Evans,Operations,Ops Coordinator,Kofi Silva,Active,21/09/2018,,,Not registered,,N
+K058,Priya Owens,Operations,Ops Coordinator,Kofi Silva,Active,10/04/2025,,,Not registered,,N
+K059,Ben Patel,Operations,Ops Coordinator,Kofi Silva,Active,27/12/2020,,,Not registered,,N
+K060,Kofi Silva,Operations,Ops Manager,Executive team,Active,4/08/2023,,,Not registered,,N
+K061,Sofia Santos,Finance,AP Clerk,Zane Usman,Active,25/02/2022,,,Not registered,,Y
+K062,Sofia Gupta,Finance,AP Clerk,Mateo Kowalski,Active,31/01/2019,,,Not registered,,Y
+K063,Xavier Gupta,Finance,AP Clerk,Emma Lee,Active,8/03/2020,,,Not registered,,N
+K064,Victor Gupta,Finance,AP Clerk,Zane Usman,Active,20/05/2026,,,Not registered,,N
+K065,Elena Hughes,Finance,AP Clerk,Mateo Kowalski,Active,12/08/2022,,,Not registered,,N
+K066,Uma Kowalski,Finance,Finance Analyst,Zane Usman,Active,23/08/2019,,,Not registered,,Y
+K067,Dev Young,Finance,Finance Analyst,Mateo Kowalski,Active,15/01/2023,,,Not registered,,Y
+K068,Carmen Silva,Finance,Finance Analyst,Emma Lee,Active,27/02/2018,,,Not registered,,N
+K069,Zane Wilson,Finance,Finance Analyst,Zane Usman,Active,13/01/2019,,,Not registered,,N
+K070,Farid Walker,Finance,Finance Analyst,Mateo Kowalski,Active,1/01/2018,,,Not registered,,N
+K071,Victor Nair,Finance,Finance Analyst,Emma Lee,Active,23/01/2023,,,Not registered,,N
+K072,Zane Usman,Finance,Finance Manager,Executive team,Active,6/07/2024,,,Not registered,,Y
+K073,Mateo Kowalski,Finance,Finance Manager,Executive team,Active,17/02/2024,,,Not registered,,N
+K074,Emma Lee,Finance,Finance Manager,Executive team,Active,7/12/2018,,,Not registered,,N
+K075,Uma Silva,IT,IT Helpdesk,Dev Hossain,Active,4/11/2024,,,Not registered,,Y
+K076,Amelia Reid,IT,IT Helpdesk,Dev Hossain,Active,25/03/2020,,,Not registered,,Y
+K077,Noah Williams,IT,IT Helpdesk,Dev Hossain,Active,12/10/2020,,,Not registered,,N
+K078,Victor Wilson,IT,IT Helpdesk,Dev Hossain,Active,10/05/2019,,,Not registered,,N
+K079,Carmen Santos,IT,IT Helpdesk,Dev Hossain,Active,18/12/2024,,,Not registered,,N
+K080,Yasmin Das,IT,IT Helpdesk,Dev Hossain,Active,2/07/2018,,,Not registered,,N
+K081,Amelia Patel,IT,IT Admin,Dev Hossain,Active,7/06/2026,,,Not registered,,Y
+K082,Amelia Wilson,IT,IT Admin,Dev Hossain,Active,17/02/2024,,,Not registered,,Y
+K083,Ben Chen,IT,IT Admin,Dev Hossain,Active,4/01/2021,,,Not registered,,N
+K084,Dev Hossain,IT,IT Manager,Executive team,Active,1/07/2025,,,Not registered,,Y
+K085,Liam Lopez,Customer Service,CS Agent,Felix Reid,Active,1/07/2026,,,Not registered,,N
+K086,Nina Brown,Customer Service,CS Agent,Victor Young,Active,15/02/2025,,,Not registered,,N
+K087,Grace Gupta,Customer Service,CS Agent,Felix Reid,Active,3/01/2022,,,Not registered,,N
+K088,Chloe Wilson,Customer Service,CS Agent,Victor Young,Active,26/09/2019,,,Not registered,,N
+K089,Kofi Okafor,Customer Service,CS Agent,Felix Reid,Active,22/01/2018,,,Not registered,,N
+K090,Amelia Nair,Customer Service,CS Agent,Victor Young,Active,7/07/2021,,,Not registered,,N
+K091,Ivan Ahmed,Customer Service,CS Agent,Felix Reid,Active,15/06/2025,,,Not registered,,N
+K092,Kofi Lee,Customer Service,CS Agent,Victor Young,Active,16/07/2024,,,Not registered,,N
+K093,Felix Reid,Customer Service,CS Team Lead,Executive team,Active,10/06/2024,,,Not registered,,N
+K094,Victor Young,Customer Service,CS Team Lead,Executive team,Active,18/08/2026,,,Not registered,,N
+K095,Yasmin Singh,HR,HR Officer,Grace Williams,Active,9/07/2023,,,Not registered,,N
+K096,Hiro Chen,HR,HR Officer,Gabriel Okafor,Active,26/09/2025,,,Not registered,,N
+K097,Yasmin Jones,HR,HR Officer,Grace Williams,Active,30/01/2026,,,Not registered,,N
+K098,Liam Khan,HR,HR Officer,Gabriel Okafor,Active,7/07/2019,,,Not registered,,N
+K099,Grace Williams,HR,HR Manager,Executive team,Active,14/02/2024,,,Not registered,,N
+K100,Gabriel Okafor,HR,HR Manager,Executive team,Active,2/07/2020,,,Not registered,,N
