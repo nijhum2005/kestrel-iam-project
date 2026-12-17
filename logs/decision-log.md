@@ -23,3 +23,7 @@ Two emergency Global Administrator accounts exist in case my normal admin accoun
 
 ## DEC-008: Contractors are internal accounts, not guest accounts
 Guest invitations failed in this free tenant, both from my script (403, guest invitations not allowed) and from the portal (insufficient privileges), even though the invite setting allowed members and admins to invite. Rather than spend more time on it, I created the six contractors as internal accounts with the Contractors department, employee IDs and contract end dates. This is recorded as a limitation, and real guest accounts could be added later.z
+
+
+## DEC-009: Direct application assignment instead of group assignment
+Group-based assignment to enterprise applications requires Microsoft Entra ID P1 or P2, which is unavailable under my current free plan. Entra displayed a licensing warning when I attempted to assign the SYS-CRM-User group to Kestrel CRM. Instead, I assigned three individual users directly: the project administrator, one Sales Rep and one Sales Manager. The SYS-CRM security groups still record intended access for the wider workforce and will be used during the scripted access review. If the project moves to a paid Entra plan, group-based application assignment could replace individual assignments.
