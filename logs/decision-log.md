@@ -11,3 +11,15 @@ Kestrel CRM uses an OIDC test app and Kestrel Payroll uses a SAML test app. HR R
 
 ## DEC-004: Use the free Default Directory as the company tenant
 Microsoft only allows paid customers to create a new Workforce tenant, and a new personal Microsoft account has no directory of its own. So I renamed my existing free directory to Kestrel Logistics. Its domain contains part of my personal email, so I hide the domain in public screenshots and replace it with a placeholder in any exported user list before publishing.
+
+## DEC-005: Business systems are represented by Entra security groups
+Group-based assignment to apps needs a paid licence, so CRM, Payroll and HR Records access is held in groups named SYS-<system>-<level>. These groups record who should have access and are checked in the access review.
+
+## DEC-006: Passwords and real domain stay off GitHub
+Each user gets a random temporary password stored only on my computer. Public files use the placeholder domain kestrel-lab.onmicrosoft.com.
+
+## DEC-007: Two emergency admin accounts
+Two emergency Global Administrator accounts exist in case my normal admin account gets locked out. Their passwords are stored only on my computer in a private folder that is never uploaded. With Security Defaults switched on, these accounts cannot be excluded from MFA, which a paid Conditional Access policy would allow. I record this as a limitation.
+
+## DEC-008: Contractors are internal accounts, not guest accounts
+Guest invitations failed in this free tenant, both from my script (403, guest invitations not allowed) and from the portal (insufficient privileges), even though the invite setting allowed members and admins to invite. Rather than spend more time on it, I created the six contractors as internal accounts with the Contractors department, employee IDs and contract end dates. This is recorded as a limitation, and real guest accounts could be added later.z
