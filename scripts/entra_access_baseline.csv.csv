@@ -1,0 +1,198 @@
+UserID,Name,System,Current access,Detail
+ADM001,Nijhum Kundu,Entra Admin Roles,IAM Analyst (project owner),Role: Global Administrator
+ADM001,Nijhum Kundu,Entra ID Sign-in,IAM Analyst (project owner),Enabled account (Member)
+BG001,Emergency Admin 1,Entra Admin Roles,Global Admin,Role: Global Administrator
+BG001,Emergency Admin 1,Entra ID Sign-in,User,Enabled account (Member)
+BG002,Emergency Admin 2,Entra Admin Roles,Global Admin,Role: Global Administrator
+BG002,Emergency Admin 2,Entra ID Sign-in,User,Enabled account (Member)
+C001,Alex Mercer (Contractor),Entra ID Sign-in,User,Enabled account (Member)
+C002,Priyanka Rao (Contractor),Entra ID Sign-in,User,Enabled account (Member)
+C003,Tom Berger (Contractor),Entra ID Sign-in,User,Enabled account (Member)
+C004,Sara Lindqvist (Contractor),Entra ID Sign-in,User,Enabled account (Member)
+C005,Marcus Webb (Contractor),Entra ID Sign-in,User,Enabled account (Member)
+C006,Hana Sato (Contractor),Entra ID Sign-in,User,Enabled account (Member)
+K001,Grace Okafor,Entra ID Sign-in,User,Enabled account (Member)
+K001,Grace Okafor,Kestrel CRM,User,Member of SYS-CRM-User
+K002,Quinn Johnson,Entra ID Sign-in,User,Enabled account (Member)
+K002,Quinn Johnson,Kestrel CRM,User,Member of SYS-CRM-User
+K003,Zane Lee,Entra ID Sign-in,User,Enabled account (Member)
+K003,Zane Lee,Kestrel CRM,User,Member of SYS-CRM-User
+K004,Amelia Brown,Entra ID Sign-in,User,Enabled account (Member)
+K004,Amelia Brown,Kestrel CRM,User,Member of SYS-CRM-User
+K005,Hannah Haddad,Entra ID Sign-in,User,Enabled account (Member)
+K005,Hannah Haddad,Kestrel CRM,User,Member of SYS-CRM-User
+K006,Farid Patel,Entra ID Sign-in,User,Enabled account (Member)
+K006,Farid Patel,Kestrel CRM,User,Member of SYS-CRM-User
+K007,Liam Murphy,Entra ID Sign-in,User,Enabled account (Member)
+K007,Liam Murphy,Kestrel CRM,User,Member of SYS-CRM-User
+K008,Emma Moore,Entra ID Sign-in,User,Enabled account (Member)
+K008,Emma Moore,Kestrel CRM,User,Member of SYS-CRM-User
+K009,Felix Owens,Entra ID Sign-in,User,Enabled account (Member)
+K009,Felix Owens,Kestrel CRM,User,Member of SYS-CRM-User
+K010,Carmen Lopez,Entra ID Sign-in,User,Enabled account (Member)
+K010,Carmen Lopez,Kestrel CRM,User,Member of SYS-CRM-User
+K011,Victor Das,Entra ID Sign-in,User,Enabled account (Member)
+K011,Victor Das,Kestrel CRM,User,Member of SYS-CRM-User
+K012,Dev Rossi,Entra ID Sign-in,User,Enabled account (Member)
+K012,Dev Rossi,Kestrel CRM,User,Member of SYS-CRM-User
+K013,Carmen Carter,Entra ID Sign-in,User,Enabled account (Member)
+K013,Carmen Carter,Kestrel CRM,User,Member of SYS-CRM-User
+K014,Layla Kowalski,Entra ID Sign-in,User,Enabled account (Member)
+K014,Layla Kowalski,Kestrel CRM,User,Member of SYS-CRM-User
+K015,Nina Moore,Entra ID Sign-in,User,Enabled account (Member)
+K015,Nina Moore,Kestrel CRM,User,Member of SYS-CRM-User
+K016,Nina Ahmed,Entra ID Sign-in,User,Enabled account (Member)
+K016,Nina Ahmed,Kestrel CRM,User,Member of SYS-CRM-User
+K017,Zane Haddad,Entra ID Sign-in,User,Enabled account (Member)
+K017,Zane Haddad,Kestrel CRM,User,Member of SYS-CRM-User
+K018,Mateo Hossain,Entra ID Sign-in,User,Enabled account (Member)
+K018,Mateo Hossain,Kestrel CRM,User,Member of SYS-CRM-User
+K019,Nina Fraser,Entra ID Sign-in,User,Enabled account (Member)
+K019,Nina Fraser,Kestrel CRM,User,Member of SYS-CRM-User
+K020,Emma Carter,Entra ID Sign-in,User,Enabled account (Member)
+K020,Emma Carter,Kestrel CRM,User,Member of SYS-CRM-User
+K021,Wen Fraser,Entra ID Sign-in,User,Enabled account (Member)
+K021,Wen Fraser,Kestrel CRM,User,Member of SYS-CRM-User
+K022,Maya Chen,Entra ID Sign-in,User,Enabled account (Member)
+K022,Maya Chen,Kestrel CRM,User,Member of SYS-CRM-User
+K023,Aisha Haddad,Entra ID Sign-in,User,Enabled account (Member)
+K023,Aisha Haddad,Kestrel CRM,User,Member of SYS-CRM-User
+K024,Felix Murphy,Entra ID Sign-in,User,Enabled account (Member)
+K024,Felix Murphy,Kestrel CRM,User,Member of SYS-CRM-User
+K025,Elena Haddad,Entra ID Sign-in,User,Enabled account (Member)
+K025,Elena Haddad,Kestrel CRM,User,Member of SYS-CRM-User
+K026,Farid Ito,Entra ID Sign-in,User,Enabled account (Member)
+K026,Farid Ito,Kestrel CRM,Admin,Member of SYS-CRM-Admin
+K027,Olivia Khan,Entra ID Sign-in,User,Enabled account (Member)
+K027,Olivia Khan,Kestrel CRM,Admin,Member of SYS-CRM-Admin
+K028,Farid Nguyen,Entra ID Sign-in,User,Enabled account (Member)
+K028,Farid Nguyen,Kestrel CRM,Admin,Member of SYS-CRM-Admin
+K029,Xavier Nguyen,Entra ID Sign-in,User,Enabled account (Member)
+K029,Xavier Nguyen,Kestrel CRM,Admin,Member of SYS-CRM-Admin
+K030,Aisha Fraser,Entra ID Sign-in,User,Enabled account (Member)
+K030,Aisha Fraser,Kestrel CRM,Admin,Member of SYS-CRM-Admin
+K031,Jia Okafor,Entra ID Sign-in,User,Enabled account (Member)
+K032,Zane Martinez,Entra ID Sign-in,User,Enabled account (Member)
+K033,Ivan Nair,Entra ID Sign-in,User,Enabled account (Member)
+K034,Quinn Okafor,Entra ID Sign-in,User,Enabled account (Member)
+K035,Kavya Moore,Entra ID Sign-in,User,Enabled account (Member)
+K036,Uma Ahmed,Entra ID Sign-in,User,Enabled account (Member)
+K037,Maya Santos,Entra ID Sign-in,User,Enabled account (Member)
+K038,Rohan Owens,Entra ID Sign-in,User,Enabled account (Member)
+K039,Sofia Patel,Entra ID Sign-in,User,Enabled account (Member)
+K040,Tariq Patel,Entra ID Sign-in,User,Enabled account (Member)
+K041,Mateo Tanaka,Entra ID Sign-in,User,Enabled account (Member)
+K042,Amelia Chen,Entra ID Sign-in,User,Enabled account (Member)
+K043,Gabriel Ito,Entra ID Sign-in,User,Enabled account (Member)
+K044,Dan Thompson,Entra ID Sign-in,User,Enabled account (Member)
+K045,Layla Nguyen,Entra ID Sign-in,User,Enabled account (Member)
+K046,Rohan Murphy,Entra ID Sign-in,User,Enabled account (Member)
+K047,Elena Fraser,Entra ID Sign-in,User,Enabled account (Member)
+K048,Carmen Das,Entra ID Sign-in,User,Enabled account (Member)
+K049,Bilal Das,Entra ID Sign-in,User,Enabled account (Member)
+K050,Olivia Walker,Entra ID Sign-in,User,Enabled account (Member)
+K051,Olivia Lee,Entra ID Sign-in,User,Enabled account (Member)
+K052,Xavier Kowalski,Entra ID Sign-in,User,Enabled account (Member)
+K053,Hiro Brown,Entra ID Sign-in,User,Enabled account (Member)
+K054,Hannah Nguyen,Entra ID Sign-in,User,Enabled account (Member)
+K055,Kofi Carter,Entra ID Sign-in,User,Enabled account (Member)
+K056,Kofi Jones,Entra ID Sign-in,User,Enabled account (Member)
+K057,Dev Evans,Entra ID Sign-in,User,Enabled account (Member)
+K058,Priya Owens,Entra ID Sign-in,User,Enabled account (Member)
+K059,Ben Patel,Entra ID Sign-in,User,Enabled account (Member)
+K060,Kofi Silva,Entra ID Sign-in,User,Enabled account (Member)
+K061,Sofia Santos,Entra ID Sign-in,User,Enabled account (Member)
+K061,Sofia Santos,Kestrel Payroll,User,Member of SYS-Payroll-User
+K062,Sofia Gupta,Entra ID Sign-in,User,Enabled account (Member)
+K062,Sofia Gupta,Kestrel Payroll,User,Member of SYS-Payroll-User
+K063,Xavier Gupta,Entra ID Sign-in,User,Enabled account (Member)
+K063,Xavier Gupta,Kestrel Payroll,User,Member of SYS-Payroll-User
+K064,Victor Gupta,Entra ID Sign-in,User,Enabled account (Member)
+K064,Victor Gupta,Kestrel Payroll,User,Member of SYS-Payroll-User
+K065,Elena Hughes,Entra ID Sign-in,User,Enabled account (Member)
+K065,Elena Hughes,Kestrel Payroll,User,Member of SYS-Payroll-User
+K066,Uma Kowalski,Entra ID Sign-in,User,Enabled account (Member)
+K066,Uma Kowalski,Kestrel Payroll,Read,Member of SYS-Payroll-Read
+K067,Dev Young,Entra ID Sign-in,User,Enabled account (Member)
+K067,Dev Young,Kestrel Payroll,Read,Member of SYS-Payroll-Read
+K068,Carmen Silva,Entra ID Sign-in,User,Enabled account (Member)
+K068,Carmen Silva,Kestrel Payroll,Read,Member of SYS-Payroll-Read
+K069,Zane Wilson,Entra ID Sign-in,User,Enabled account (Member)
+K069,Zane Wilson,Kestrel Payroll,Read,Member of SYS-Payroll-Read
+K070,Farid Walker,Entra ID Sign-in,User,Enabled account (Member)
+K070,Farid Walker,Kestrel Payroll,Read,Member of SYS-Payroll-Read
+K071,Victor Nair,Entra ID Sign-in,User,Enabled account (Member)
+K071,Victor Nair,Kestrel Payroll,Read,Member of SYS-Payroll-Read
+K072,Zane Usman,Entra ID Sign-in,User,Enabled account (Member)
+K072,Zane Usman,Kestrel Payroll,Admin,Member of SYS-Payroll-Admin
+K073,Mateo Kowalski,Entra ID Sign-in,User,Enabled account (Member)
+K073,Mateo Kowalski,Kestrel Payroll,Admin,Member of SYS-Payroll-Admin
+K074,Emma Lee,Entra ID Sign-in,User,Enabled account (Member)
+K074,Emma Lee,Kestrel Payroll,Admin,Member of SYS-Payroll-Admin
+K075,Uma Silva,Entra Admin Roles,User,Role: Helpdesk Administrator
+K075,Uma Silva,Entra ID Sign-in,User,Enabled account (Member)
+K075,Uma Silva,Kestrel CRM,Read,Member of SYS-CRM-Read
+K076,Amelia Reid,Entra Admin Roles,User,Role: Helpdesk Administrator
+K076,Amelia Reid,Entra ID Sign-in,User,Enabled account (Member)
+K076,Amelia Reid,Kestrel CRM,Read,Member of SYS-CRM-Read
+K077,Noah Williams,Entra Admin Roles,User,Role: Helpdesk Administrator
+K077,Noah Williams,Entra ID Sign-in,User,Enabled account (Member)
+K077,Noah Williams,Kestrel CRM,Read,Member of SYS-CRM-Read
+K078,Victor Wilson,Entra Admin Roles,User,Role: Helpdesk Administrator
+K078,Victor Wilson,Entra ID Sign-in,User,Enabled account (Member)
+K078,Victor Wilson,Kestrel CRM,Read,Member of SYS-CRM-Read
+K079,Carmen Santos,Entra Admin Roles,User,Role: Helpdesk Administrator
+K079,Carmen Santos,Entra ID Sign-in,User,Enabled account (Member)
+K079,Carmen Santos,Kestrel CRM,Read,Member of SYS-CRM-Read
+K080,Yasmin Das,Entra Admin Roles,User,Role: Helpdesk Administrator
+K080,Yasmin Das,Entra ID Sign-in,User,Enabled account (Member)
+K080,Yasmin Das,Kestrel CRM,Read,Member of SYS-CRM-Read
+K081,Amelia Patel,Entra Admin Roles,Admin,Role: User Administrator
+K081,Amelia Patel,Entra ID Sign-in,User,Enabled account (Member)
+K081,Amelia Patel,Kestrel CRM,Admin,Member of SYS-CRM-Admin
+K082,Amelia Wilson,Entra Admin Roles,Admin,Role: User Administrator
+K082,Amelia Wilson,Entra ID Sign-in,User,Enabled account (Member)
+K082,Amelia Wilson,Kestrel CRM,Admin,Member of SYS-CRM-Admin
+K083,Ben Chen,Entra Admin Roles,Admin,Role: User Administrator
+K083,Ben Chen,Entra ID Sign-in,User,Enabled account (Member)
+K083,Ben Chen,Kestrel CRM,Admin,Member of SYS-CRM-Admin
+K084,Dev Hossain,Entra Admin Roles,Read,Role: Global Reader
+K084,Dev Hossain,Entra ID Sign-in,User,Enabled account (Member)
+K085,Liam Lopez,Entra ID Sign-in,User,Enabled account (Member)
+K085,Liam Lopez,Kestrel CRM,Read,Member of SYS-CRM-Read
+K086,Nina Brown,Entra ID Sign-in,User,Enabled account (Member)
+K086,Nina Brown,Kestrel CRM,Read,Member of SYS-CRM-Read
+K087,Grace Gupta,Entra ID Sign-in,User,Enabled account (Member)
+K087,Grace Gupta,Kestrel CRM,Read,Member of SYS-CRM-Read
+K088,Chloe Wilson,Entra ID Sign-in,User,Enabled account (Member)
+K088,Chloe Wilson,Kestrel CRM,Read,Member of SYS-CRM-Read
+K089,Kofi Okafor,Entra ID Sign-in,User,Enabled account (Member)
+K089,Kofi Okafor,Kestrel CRM,Read,Member of SYS-CRM-Read
+K090,Amelia Nair,Entra ID Sign-in,User,Enabled account (Member)
+K090,Amelia Nair,Kestrel CRM,Read,Member of SYS-CRM-Read
+K091,Ivan Ahmed,Entra ID Sign-in,User,Enabled account (Member)
+K091,Ivan Ahmed,Kestrel CRM,Read,Member of SYS-CRM-Read
+K092,Kofi Lee,Entra ID Sign-in,User,Enabled account (Member)
+K092,Kofi Lee,Kestrel CRM,Read,Member of SYS-CRM-Read
+K093,Felix Reid,Entra ID Sign-in,User,Enabled account (Member)
+K093,Felix Reid,Kestrel CRM,User,Member of SYS-CRM-User
+K094,Victor Young,Entra ID Sign-in,User,Enabled account (Member)
+K094,Victor Young,Kestrel CRM,User,Member of SYS-CRM-User
+K095,Yasmin Singh,Entra ID Sign-in,User,Enabled account (Member)
+K095,Yasmin Singh,Kestrel HR Records,User,Member of SYS-HRRecords-User
+K095,Yasmin Singh,Kestrel Payroll,Read,Member of SYS-Payroll-Read
+K096,Hiro Chen,Entra ID Sign-in,User,Enabled account (Member)
+K096,Hiro Chen,Kestrel HR Records,User,Member of SYS-HRRecords-User
+K096,Hiro Chen,Kestrel Payroll,Read,Member of SYS-Payroll-Read
+K097,Yasmin Jones,Entra ID Sign-in,User,Enabled account (Member)
+K097,Yasmin Jones,Kestrel HR Records,User,Member of SYS-HRRecords-User
+K097,Yasmin Jones,Kestrel Payroll,Read,Member of SYS-Payroll-Read
+K098,Liam Khan,Entra ID Sign-in,User,Enabled account (Member)
+K098,Liam Khan,Kestrel HR Records,User,Member of SYS-HRRecords-User
+K098,Liam Khan,Kestrel Payroll,Read,Member of SYS-Payroll-Read
+K099,Grace Williams,Entra ID Sign-in,User,Enabled account (Member)
+K099,Grace Williams,Kestrel HR Records,Admin,Member of SYS-HRRecords-Admin
+K099,Grace Williams,Kestrel Payroll,User,Member of SYS-Payroll-User
+K100,Gabriel Okafor,Entra ID Sign-in,User,Enabled account (Member)
+K100,Gabriel Okafor,Kestrel HR Records,Admin,Member of SYS-HRRecords-Admin
+K100,Gabriel Okafor,Kestrel Payroll,User,Member of SYS-Payroll-User
