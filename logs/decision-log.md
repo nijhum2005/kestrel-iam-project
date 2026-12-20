@@ -33,3 +33,19 @@ Kestrel Logistics uses Microsoft Entra ID as the external OpenID Connect (OIDC) 
 
 ## DEC-011: Separate administrator identities are maintained across platforms
 The project administrator uses a personal Microsoft account (nijhum1167554@gmail.com) for the Kestrel Entra ID environment and a La Trobe student account (22221701@students.latrobe.edu.au) for the Okta organisation. These accounts are maintained separately because the two platforms were initially registered using different email addresses. The Entra ID email claim is used as the Okta Identity Provider username through idpuser.email. Account matching and automatic linking must be validated before treating the two identities as one person. This distinction is documented to avoid confusing separate administrator accounts with the fictional Kestrel Logistics workforce identities.
+
+## DEC-012: Use a local Flask application to test OIDC
+
+A local Python Flask application was developed using Authlib to test OpenID Connect authentication with the Kestrel Federation Test application in Okta. The Authorization Code flow was selected for the test. This provides a working browser-based test without requiring a separately hosted application or paid hosting. The application successfully authenticated a pilot user and retrieved the user's name, email and subject identifier. The Flask application is a test client, not a production business application.
+
+## DEC-013: Use IAMShowcase as the SAML test Service Provider
+
+IAMShowcase was selected as the external Service Provider for testing SAML 2.0 with the Kestrel HR Portal Okta application. This allows the project to demonstrate SAML authentication without building a separate production HR application. Okta IdP metadata is required by IAMShowcase to generate its unique SP-initiated SSO URL.
+
+## DEC-014: Assign Okta test applications by department group
+
+The Kestrel Federation Test OIDC application is assigned to DEPT-IT, while the Kestrel HR Portal SAML application is assigned to DEPT-Finance. Department-based group assignments were selected to demonstrate role-based application access rather than assigning each pilot user individually.
+
+## DEC-015: Apply stronger MFA requirements to Finance
+
+A dedicated Kestrel Finance MFA authentication policy was configured for the Finance application. The policy requires two authentication factors and phishing-resistant authentication. Re-authentication frequency is configured in the policy. This decision demonstrates stronger authentication requirements for access to Finance resources.
